@@ -1,5 +1,13 @@
 {
   "format": 1,
   "name": "Glopper",
-  "extensions": []
+  "extensions": [
+    {
+      "id": "models",
+      "name": "Models",
+      "by": "porrijjj",
+      "about": "Make and review 3D game models step by step with an AI agent, from reference images to a clay sculpt—no materials, rigs, or animation yet. Needs no separate 3D software or paid service, and has only been tried on Windows so far.",
+      "repo": "https://github.com/porrijjj/glopper-models"
+    }
+  ]
 }
