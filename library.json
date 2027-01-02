@@ -6,7 +6,7 @@
       "id": "models",
       "name": "Models",
       "by": "porrijjj",
-      "about": "Make and review 3D game models step by step with an AI agent, from reference images to a clay sculpt—no materials, rigs, or animation yet. Needs no separate 3D software or paid service, and has only been tried on Windows so far.",
+      "about": "Make and review 3D game models—props, people, animals and machines—with an AI agent, tried through references, clay sculpts and game meshes (cloth and hair cards included). Guides and tools cover materials, rigging and optional LODs too, not yet tried on full models; no animation is planned. Needs no separate 3D software or extra paid service; tried on Windows only.",
       "repo": "https://github.com/porrijjj/glopper-models"
     }
   ]
